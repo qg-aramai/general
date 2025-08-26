@@ -1,0 +1,38 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "sf": "https://developer.salesforce.com/docs/atlas.en-us.api_rest.meta/api_rest/",
+    "APIDocumentation": "https://schema.org/APIReference"
+  },
+  "@type": "APIDocumentation",
+  "name": "Salesforce APIs",
+  "schemas": [
+    {
+      "@type": "APISchema",
+      "@id": "https://salesforce.com/api/schemas/Get_Account",
+      "identifier": "Get Account",
+      "name": "Get Account",
+      "endpoint": "https://your-instance.salesforce.com/services/data/v58.0/sobjects/Account/{id}",
+      "httpMethod": "GET",
+      "responseSchemas": [
+        {
+          "$schema": "https://json-schema.org/draft-07/schema",
+          "type": "object",
+          "properties": {
+            "Id": {
+              "type": "string",
+              "pattern": "^[a-zA-Z0-9]{15}([a-zA-Z0-9]{3})?$",
+              "description": "Salesforce unique identifier"
+            },
+            "Name": {
+              "type": "string"
+            },
+            "Industry": {
+              "type": "string"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
